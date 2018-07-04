@@ -19,3 +19,7 @@ Go to subfolder "test" and run `go test`.
 ### Release an Update
 
 Simply make a PR / merge request.
+
+## Versioning
+
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/hexonet/go-sdk/tags).
