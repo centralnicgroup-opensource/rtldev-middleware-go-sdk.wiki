@@ -51,15 +51,14 @@ Create a new release out of that new tag and provide release details about the c
 
 ## Update Changelog
 
+After having changes merged and released, run 
+
+```bash
+auto-changelog --commit-limit false --output HISTORY.md
+```
+
+Commit and push the changes. 
 
 ## Generate SDK Documentation
 
-Read [here]().
-
-
-## Resources
-
-... the above go documentation server that comes also with further informations around GO.
-[Learn Go in Y Minutes](https://learnxinyminutes.com/docs/go/)
-[An Introduction to Programming in GO](https://www.golang-book.com/books/intro)
-[Go by Example](https://gobyexample.com/)
+Read [here](https://github.com/hexonet/go-sdk/wiki/SDK-Documentation).
