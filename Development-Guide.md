@@ -9,3 +9,13 @@ VS Studio Code will ask you to install some plugins when you start developing a 
 
 Clone the git repository into your standard go folder structure by  `go get github.com/hexonet/go-sdk`.
 We have also a demo app available showing how to integrate and use our SDK. See [here](https://github.com/hexonet/go-sdk-demo).
+
+## Development
+
+## Run Tests
+
+Go to subfolder "test" and run `go test`.
+
+### Release an Update
+
+Simply make a PR / merge request.
