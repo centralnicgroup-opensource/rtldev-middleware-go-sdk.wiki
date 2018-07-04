@@ -7,14 +7,19 @@ Installed GO on OS-side as described [here](https://golang.org/doc/install). Res
 We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for GO/GOLANG Development described [here](https://code.visualstudio.com/docs/languages/go). VS Studio Code will ask you to install some plugins when you start developing e.g.: gopkgs, goreturns, gocode. Just confirm!
 If you prefer any other IDE / Editor, it is fine.
 
+## Run Tests
+
+Go to subfolder "test" and run `go test`. Please fix all issues before creating a PR.
+
 ## Clone your fork
 
 Clone the git repository into your standard go folder structure by  `go get github.com/<username>/go-sdk`.
 
 ## Pull Request (PR) Procedure
 * fork our project and create a new branch.
-* [clone]() it and check this branch out
+* [clone](https://github.com/hexonet/go-sdk/wiki/Development-Guide#clone-your-fork) it and check this branch out
 * apply your desired changes / extensions
+* [run tests](https://github.com/hexonet/go-sdk/wiki/Development-Guide#run-tests)
 * commit and push it to remote
 * open a pull request (PR)
 
@@ -46,28 +51,11 @@ Create a new release out of that new tag and provide release details about the c
 
 ## Update Changelog
 
-After having changes merged and released, godoc.org should recognize this automatically.
 
+## Generate SDK Documentation
 
+Read [here]().
 
-## Development
-
-## Run Tests
-
-Go to subfolder "test" and run `go test`.
-
-### Release an Update
-
-Simply make a PR / merge request.
-
-
-
-## Documentation
-
-Run `godoc -http=:6060` on command line and access it via [http://localhost:6060](http://localhost:6060).
-Navigate to "packages" > "apiconnector".
-
-Alternative: See our SDK @ [GoDoc.org](https://godoc.org/github.com/hexonet/go-sdk)
 
 ## Resources
 
