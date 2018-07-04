@@ -8,9 +8,10 @@ Please read our [Contributing guide lines](https://github.com/hexonet/go-sdk/blo
 We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for GO/GOLANG Development described [here](https://code.visualstudio.com/docs/languages/go). VS Studio Code will ask you to install some plugins when you start developing e.g.: gopkgs, goreturns, gocode. Just confirm!
 If you prefer any other IDE / Editor, it is fine.
 
-## Run Tests
+## Run Tests and Source Code Validation
 
 Go to subfolder "test" and run `go test`. Please fix all issues before creating a PR.
+Use `gofmt -w mygofile.go` to apply style check and auto-fixing on it.
 
 ## Clone your fork
 
@@ -20,7 +21,7 @@ Clone the git repository into your standard go folder structure by  `go get gith
 * fork our project and create a new branch.
 * [clone](https://github.com/hexonet/go-sdk/wiki/Development-Guide#clone-your-fork) it and check this branch out
 * apply your desired changes / extensions
-* [run tests](https://github.com/hexonet/go-sdk/wiki/Development-Guide#run-tests)
+* [run tests and source code validation](https://github.com/hexonet/go-sdk/wiki/Development-Guide#run-tests-and-source-code-validation)
 * commit and push it to remote
 * open a pull request (PR)
 
