@@ -59,7 +59,7 @@ Create a new release out of that new tag and provide release details about the c
 After having changes merged and released, run 
 
 ```bash
-auto-changelog --commit-limit false --output HISTORY.md
+./scripts/changelog.sh
 ```
 
 Commit and push the changes. 
