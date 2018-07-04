@@ -2,7 +2,8 @@ Please read our [Contributing guide lines](https://github.com/hexonet/go-sdk/blo
 
 ## Requirements
 
-Installed GO on OS-side as described [here](https://golang.org/doc/install). Restart your machine after installing GO.
+* Installed [GO/GOLANG](https://golang.org/doc/install). Restart your machine after installing GO.
+* Installed nodejs/npm and globally installed module `auto-changelog`. We suggest to use [nvm](https://github.com/creationix/nvm). This is only required in case you plan to generate an updated changelog version.
 
 We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for GO/GOLANG Development described [here](https://code.visualstudio.com/docs/languages/go). VS Studio Code will ask you to install some plugins when you start developing e.g.: gopkgs, goreturns, gocode. Just confirm!
 If you prefer any other IDE / Editor, it is fine.
