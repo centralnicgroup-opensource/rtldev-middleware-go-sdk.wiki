@@ -1,6 +1,6 @@
 If you have questions concerning our SDK, feel free to get in touch with us through:
 
-* [Slack](https://hexonet-sdk.slack.com)
+* [Slack](https://hexonet-sdk.slack.com/messages/CBFHLTL2X)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/go-sdk)
 * The listed developers in the project [README](https://github.com/hexonet/go-sdk#readme)
 * our Support, [see](https://hexonet.support)
