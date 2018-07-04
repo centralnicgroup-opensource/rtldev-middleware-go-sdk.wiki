@@ -10,9 +10,11 @@ If you prefer any other IDE / Editor, it is fine.
 
 ## Run Tests and Source Code Validation
 
-Go to subfolder "test" and run `go test`. Please fix all issues before creating a PR.
-
-Use `gofmt -w mygofile.go` to apply style check and auto-fixing on it.
+By running:
+```bash
+./scripts/test-go.sh
+./scripts/validate-go.sh
+```
 
 ## Clone your fork
 
