@@ -8,7 +8,7 @@
 * [Release Notes](https://github.com/hexonet/go-sdk/wiki/Release-Notes)
 
 ### Contact Us
-* [Slack](https://hexonet-sdk.slack.com)
+* [Slack](https://hexonet-sdk.slack.com/messages/CBFHLTL2X)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/go-sdk)
 * [Listed Developers](https://github.com/hexonet/go-sdk#readme)
 * [Support Team](https://hexonet.support)
