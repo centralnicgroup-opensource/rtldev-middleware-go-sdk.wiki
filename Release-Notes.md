@@ -1,0 +1,1 @@
+Have an eye on [this](https://github.com/hexonet/go-sdk/releases) page or the auto-generated [changelog](https://github.com/hexonet/go-sdk/blob/master/HISTORY.md).
