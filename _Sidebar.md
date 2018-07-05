@@ -10,5 +10,5 @@
 ### Contact Us
 * [Slack](https://hexonet-sdk.slack.com/messages/CBFHLTL2X)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/go-sdk)
-* [Listed Developers](https://github.com/hexonet/go-sdk#readme)
+* [Listed Developers](https://github.com/hexonet/go-sdk/blob/master/README.md#authors)
 * [Support Team](https://hexonet.support)
