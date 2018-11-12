@@ -37,33 +37,8 @@ TIA for your PR and thus for your support of this project. As we have further SD
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/hexonet/go-sdk/tags).
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/hexonet/go-sdk/tags). New version numbers will be set automatically through npm module `semantic-release` which is part of our CI/CD.
 
 ## Releasing
 
-Merge the desired changes in case tests and code validation succeed.
-Then create a new tag version by
-
-```bash
-git tag -a v1.2.3 master
-# please replace the semver version accordingly
-
-git push --tags
-# push the tags to remote
-```
-
-Create a new release out of that new tag and provide release details about the changes applied in the [git interface](https://github.com/hexonet/go-sdk/releases). In case of breaking changes, describe what has changed and how to migrate.
-
-## Update Changelog
-
-After having changes merged and released, run 
-
-```bash
-./scripts/changelog.sh
-```
-
-Commit and push the changes. 
-
-## Generate SDK Documentation
-
-Read [here](https://github.com/hexonet/go-sdk/wiki/SDK-Documentation).
+Our Travis CI integration cares about checking the PR for issues. If all looks fine, please care about rebasing to current HEAD of master branch. Now you can merge the PR into master branch. Travis CI and semantic-release care about releasing and uploading. This also includes automatic update of changelog and source code documentation.
