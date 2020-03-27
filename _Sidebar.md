@@ -1,4 +1,4 @@
-[![HEXONET](https://hexonet.support/file.php/2238DCRNHQXJTTDTMZP0/5a79e2d39d3a9_hexonet.png)](https://www.hexonet.net)
+[![HEXONET](https://hexonet.support/assets/img/logo_hexonet.png)](https://www.hexonet.net)
 
 ## GO/GOLANG SDK
 * [Development Guide](https://github.com/hexonet/go-sdk/wiki/Development-Guide)
